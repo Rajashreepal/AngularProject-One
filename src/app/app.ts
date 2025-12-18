@@ -10,7 +10,7 @@ import { FooterComponent } from './Components/footer/footer';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('Rajashree Pal');
+  protected readonly title = signal('Rajashree Project1');
 }
 
 
